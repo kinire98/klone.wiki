@@ -1,1 +1,1 @@
-<a href="./Default-behaviour" style="float:right;">Next -></a>
+<a href="./Basic-behaviour" style="float:right;">Next -></a>
