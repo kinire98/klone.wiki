@@ -17,3 +17,36 @@ For deleting a default pass `None` with the flag
 ### Suggestion
 You can store one target default path, and store in there multiple backups for different files.  
 It will be something like this: 
+```
+|
+|\_ klone
+|        \
+|         |\_ src
+|         |
+|         |
+|          \_ target
+|
+|
+|\_ Pictures
+|           |\_ Family pictures
+|           |
+|           |
+|            \_ Holiday pictures
+|
+ \_ kopy
+        \
+         \_ klone
+         |       \
+         |        |\_ src
+         |        |
+         |        |
+         |         \_ target
+         |
+         |
+          \_ Pictures
+                     |\_ Family pictures
+                     |
+                     |
+                      \_ Holiday pictures
+                    
+```
