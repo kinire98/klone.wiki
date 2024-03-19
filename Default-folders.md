@@ -28,6 +28,7 @@ It will be something like this:
 |
 |
 |\_ Pictures
+|           \
 |           |\_ Family pictures
 |           |
 |           |
@@ -44,6 +45,7 @@ It will be something like this:
          |
          |
           \_ Pictures
+                     \
                      |\_ Family pictures
                      |
                      |
