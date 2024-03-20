@@ -25,4 +25,8 @@ The generated file structure will look something like this:
                   |
                   |
                    \_ target
-```
+```  
+  
+  
+  
+[Next ->](./Default-folders)
