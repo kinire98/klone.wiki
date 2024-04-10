@@ -21,3 +21,5 @@ For a better reference see [glob Pattern struct documentation](https://docs.rs/g
 
 ## `-r` flag
 To delete an exclusion use the `-r`/`--remove-exclusion` flag. Similar to the `-e` flag it will ask you to enter the exclusion you want to delete (remember to run `klone -l` to see all the exclusions). It must match entirely with the exclusion you want to add. When deleted it will output the remaining exclusions.  
+## Windows note  
+If you use the app in Windows you'll see that the app has the `.git`, `*.o`, `*.bin` and `*.lock` exclusions added by default. This is because Windows gives an error when trying to access these kind of files. These are the ones that gave me a fail, maybe there are more of them. If you find any, please open an issue with the extension of the file that was trying to be copied
